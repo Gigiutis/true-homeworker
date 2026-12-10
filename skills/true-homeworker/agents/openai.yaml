@@ -1,0 +1,6 @@
+interface:
+  display_name: "True Homeworker"
+  short_description: "Homework, essays, math, quizzes and red-pen worksheets"
+
+policy:
+  allow_implicit_invocation: true
