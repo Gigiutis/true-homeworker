@@ -1,0 +1,24 @@
+{
+  "name": "true-homeworker",
+  "version": "1.0.0",
+  "author": {
+    "name": "gigiutis"
+  },
+  "description": "Homework and classwork assistant: human-sounding written work, research, math, quizzes, and worksheets filled in as red-pen handwriting.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "True Homeworker",
+    "shortDescription": "Homework, essays, math, quizzes and red-pen worksheets",
+    "longDescription": "Handles homework and classwork of every kind. Writes essays and answers in a natural student voice, researches with scholarly sources, solves math with just enough working, answers quiz questions, and fills in worksheets (Word, PDF, photos, slides, spreadsheets) as red-pen handwriting with hand-drawn circles for multiple choice.",
+    "developerName": "gigiutis",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Fill in this worksheet in red, based on the book pages I sent",
+      "Solve these math exercises and show the working"
+    ]
+  }
+}
